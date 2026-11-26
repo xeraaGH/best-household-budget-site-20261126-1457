@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger — The Marlowe Family Budget</title>
+<meta name="description" content="Hearth & Ledger: the Marlowe family's household budget for November 2026 — income, spending, budgets, bills, savings goals and reports, all in one place.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">&#127968;</span>
+      <span class="brand-text"><strong>Hearth &amp; Ledger</strong><small>The Marlowe family &middot; November 2026</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#/" data-route="">Dashboard</a>
+      <a href="#/transactions" data-route="transactions">Transactions</a>
+      <a href="#/budgets" data-route="budgets">Budgets</a>
+      <a href="#/bills" data-route="bills">Bills</a>
+      <a href="#/goals" data-route="goals">Goals</a>
+      <a href="#/reports" data-route="reports">Reports</a>
+    </nav>
+  </div>
+  <div class="month-strip">
+    <div class="wrap month-strip-inner">
+      <span class="month-label">November 2026</span>
+      <span class="month-note" id="month-note">26 days in &middot; 4 days to go</span>
+      <span class="month-remaining" id="header-remaining"></span>
+    </div>
+  </div>
+</header>
+
+<main id="view" class="wrap" aria-live="polite"></main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>Hearth &amp; Ledger</strong> — a household budget kept by the Marlowe family: Dana &amp; Priya Marlowe and their daughter June, in Portland, Oregon. All figures are in US dollars for November 2026. Your changes are saved in this browser only.</p>
+    <p class="fine">Made for the make.fun bounty &ldquo;Make the best household budget site&rdquo;.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
